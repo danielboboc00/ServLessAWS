@@ -1,0 +1,12 @@
+# Terraform state holds secrets in plain text: never commit it
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform/
+
+# Build output
+files/
+
+# OS / download metadata
+__MACOSX/
+*:Zone.Identifier
